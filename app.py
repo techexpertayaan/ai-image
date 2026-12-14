@@ -75,7 +75,7 @@ def ___DARK_EnvoLopE___(ok, inp, outs, secs, error=None):
     }
     return json.dumps(body, indent=4, ensure_ascii=False)
 
-def ___DARK-LMNx9___(data: bytes) -> str | None:
+def ___DARK_LMNx9___(data: bytes) -> str | None:
     for attempt in range(2):
         try:
             r = S.post(
